@@ -89,16 +89,6 @@ dialog img{max-height:76vh;max-height:76dvh;max-width:100%;flex:none;display:blo
 @media(min-width:650px){.frame.enlarged+.controls:before{display:none}}
 @media(max-width:365px){.controls{gap:9px}.controls button{padding-inline:12px}}
 .model .stepper button{cursor:pointer}
-
-.trial{display:flex;align-items:center;justify-content:center;gap:12px;padding:13px 15px;min-height:54px;margin:18px auto 0;border-radius:14px;color:#fff;background:#126e69;box-shadow:0 6px 16px #10494716;line-height:1.55}
-.trial strong{font-size:17px;letter-spacing:1px}
-.trial span{font-size:13px;color:#f1fffb;border-left:1px solid #ffffff73;padding-left:12px}
-.trial::after{content:"↗";font:20px/1 Arial;color:#fff}
-.trial:hover{background:#105b58}
-.trial:focus-visible,footer .try-again:focus-visible{outline:3px solid #d16842;outline-offset:3px}
-footer .try-again{display:block;width:fit-content;margin:19px auto 0;border:none;padding:7px 10px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
-footer .try-again+a{margin-top:10px}
-@media(max-width:365px){.trial{gap:8px;padding-inline:8px}.trial strong{font-size:15px}.trial span{font-size:12px;padding-left:8px}}
 </style></head>
 <body><main id="start"><header>
 <div class="top"><span>LEAVE FOR YOU</span><a href="#intro">作品介绍 ↓</a></div>
@@ -107,7 +97,6 @@ footer .try-again+a{margin-top:10px}
 <figure><video playsinline webkit-playsinline controls preload="none" aria-label="《留给你的》宣传视频" src="./film.mp4" poster="./art/poster.jpg"></video></figure>
 <div class="bar"><button id="play">▶　播放视频 · 01:16</button><a id="direct" href="./film.mp4">直接打开视频 ↗</a></div>
 <p class="note">宣传视频初版，基于现有 App UI 截图制作，<wbr>非真实 App 操作录屏。</p>
-<a class="trial" href="https://sparkling-yeot-a6942a.netlify.app/" target="_blank" rel="noopener noreferrer"><strong>立即体验</strong><span>V1 网页演示版 · 免安装</span></a>
 </header>
 <nav class="chapters" id="intro" aria-label="作品介绍目录"><a href="#why"><b>01</b>项目背景</a><a href="#product"><b>02</b>产品设计</a><a href="#model"><b>03</b>商业模式</a></nav>
 <section class="why" id="why">
@@ -215,10 +204,9 @@ footer .try-again+a{margin-top:10px}
 <p>相关功能均已实现，目前正在持续优化。</p>
 <div class="pair"><button class="zoom" aria-label="放大查看照片页"><img src="./art/app_photos.webp" alt="按人物整理的照片页" width="775" height="1680" style="height:auto"></button><button class="zoom" aria-label="放大查看时光信箱"><img src="./art/app_letters.webp" alt="时光信箱的待送达与已送达列表" width="775" height="1680" style="height:auto"></button></div>
 </section>
-<footer><img src="./art/stone_logo.webp" alt="" width="331" height="248" style="height:auto"><h2>留给你的，不只是文件。</h2><p>把重要的爱，留给重要的人。</p><a class="try-again" href="https://sparkling-yeot-a6942a.netlify.app/" target="_blank" rel="noopener noreferrer">体验 V1 网页演示版 ↗</a><a href="#start">回到视频 ↑</a></footer>
+<footer><img src="./art/stone_logo.webp" alt="" width="331" height="248" style="height:auto"><h2>留给你的，不只是文件。</h2><p>把重要的爱，留给重要的人。</p><a href="#start">回到视频 ↑</a></footer>
 </main><dialog aria-label="图片大图"><div class="frame"><img alt=""></div><div class="controls"><button id="magnify">放大细节</button><button id="dismiss">关闭大图 ×</button></div></dialog><script>
 const v=document.querySelector('video'),play=document.querySelector('#play');
-document.querySelectorAll('.trial,.try-again').forEach(link=>link.addEventListener('click',()=>{if(!v.paused)v.pause()}));
 play.onclick=()=>v.paused?v.play().catch(e=>{if(e.name!=='AbortError')location.href=document.querySelector('#direct').href}):v.pause();
 const preview=document.createElement('button');
 preview.className='poster-play';preview.textContent='▶';preview.setAttribute('aria-label','播放宣传视频');
