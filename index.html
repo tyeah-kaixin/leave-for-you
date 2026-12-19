@@ -39,6 +39,56 @@ dialog{background:transparent;padding:0;border:0;margin:auto;max-width:99vw;max-
 @media(orientation:landscape) and (max-height:540px){figure{max-width:145svh;margin-inline:auto}header{padding-top:12px}.top,header h1,.motto{display:none}figure{margin-top:0}}
 
 .trust .safety img{width:24%;margin-left:4px}.trust .safety h2{font-size:clamp(22px,6.1vw,36px)}.note{text-wrap:balance}.poster-play{position:absolute;inset:auto auto 12px 12px;color:#fff;width:40px;height:40px;line-height:40px;text-align:center;padding-left:3px;border-radius:50%;background:#063c3dc9;font:16px/40px Arial;box-shadow:0 2px 6px #0001}.poster-play:focus-visible{outline:2px solid #fff}.stage{touch-action:pan-y pinch-zoom}figure:has(.poster-play) video{cursor:pointer}
+
+/* 商业章节沿用演示稿的青绿标题与珊瑚色标记。 */
+.model{padding-bottom:0;background:linear-gradient(#f2faf6,#fffefa 530px)}
+.model h2{color:#173f42}.model h3{display:flex;align-items:center;gap:12px;font-size:clamp(21px,5vw,27px);margin:0 0 14px}
+.model h3 i{font:italic 20px/1 Georgia,serif;color:#b45432}
+.model .plan{margin-top:12px;font-size:13px;color:#567473}
+.model dl,.model dd,.model ol{margin:0;padding:0}
+.model .market,.blueprint,.revenue{margin-top:35px}
+.model dt{font-weight:600;color:#116865;line-height:1.55}.model dd{color:#3f6061;line-height:1.75;font-size:15px}
+.audience{display:grid;grid-template-columns:30% 1fr}.audience dt,.model .audience dd{border-top:1px solid #d5e7e1;padding:15px 0}
+.audience dt{font-size:15px}.model .audience dd{padding-left:12px}
+.canvas-pic{display:block;width:100%;margin:16px 0 0;cursor:zoom-in}
+.canvas-pic img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 6px 22px #164c4c0d}
+.canvas-pic span{display:inline-block;font-size:13px;color:#086862;padding:11px 0}
+.model .nine{margin-top:5px}.nine summary{padding:3px 0}.nine dt{margin:17px 0 4px}.nine dt b{margin-right:12px;font:italic 16px Georgia;color:#ad4b2a}
+.model .nine dd{padding-left:29px;font-size:15px}
+.growth{margin:34px -7.08% 0;padding:32px 7.08%;background:linear-gradient(145deg,#e9f8f4,#f6faf3 85%);border-radius:26px}
+.cycle{position:relative;margin:12px auto 10px;max-width:540px}
+.cycle img{height:auto}.cycle span{position:absolute;width:18.3%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;border:2px solid transparent;transition:box-shadow .3s ease,border-color .3s ease}
+.cycle span.on{border-color:#e58152;box-shadow:0 0 0 5px #f8b0813b,0 1px 18px #ee9b602e}
+.stepper{display:flex;border-bottom:1px solid #b9d8d0}
+.stepper button{flex:1;font-size:15px;line-height:44px;border-bottom:3px solid transparent;color:#295b5b}
+.stepper button[aria-pressed=true]{border-bottom-color:#cf6236;font-weight:bold;color:#a33f19}
+#insight{min-height:6.4em;font-size:15px;margin-top:12px}
+.model .principles{list-style:none;padding-top:16px;border-top:1px solid #cfe2dc}
+.principles li{color:#37585a;font-size:15px;padding-left:17px;position:relative}
+.principles li+li{margin-top:9px}
+.principles li:before{content:"";position:absolute;top:.74em;left:1px;width:6px;height:6px;border-radius:50%;background:#df7847}
+.model .fees{margin:18px 0 28px}.fees dt{position:relative;padding-left:45px;padding-top:16px;border-top:1px solid #d5e7e1;font-size:17px}
+.fees img{position:absolute;left:0;top:17px;width:31px;height:31px;mix-blend-mode:multiply}.model .fees dd{padding:4px 0 14px 45px}
+.cost{border-left:3px solid #ee966a;padding-left:17px}.cost h4{font-size:19px;color:#146963;margin:0 0 9px}.cost p+p{margin-top:10px}
+.progress{margin-top:42px;background:linear-gradient(#eef7f3,#fffefa 410px)}
+/* 原图以可滚动的方式放大，保留图片比例。 */
+dialog{width:min(96vw,1280px);max-width:96vw;overflow:visible}
+.frame{display:flex;max-height:76vh;max-height:76dvh;overflow:auto;overscroll-behavior:contain;border-radius:14px;touch-action:pan-x pan-y pinch-zoom}
+dialog img{max-height:76vh;max-height:76dvh;max-width:100%;flex:none;display:block;background:#fffefa}
+.frame.enlarged img{width:var(--expanded);max-height:none;max-width:none;cursor:zoom-out}
+.controls{display:flex;justify-content:center;align-items:center;gap:16px;padding:12px 0}
+.controls button{font-size:14px;line-height:24px;padding:9px 18px;border-radius:22px;border:1px solid #89b1ab}
+.controls button:last-child{background:#fffcf6;color:#124c49}
+@media(min-width:650px){.growth{margin-inline:-12.5%;padding:38px 12.5%}.audience dt,.model .audience dd,.model .fees dd,.principles li,#insight{font-size:16px}.model .market,.blueprint,.revenue{margin-top:48px}#insight{min-height:4.7em}.stepper button{font-size:17px}}
+@media(max-width:365px){.model .audience dt{font-size:13px}.model dd,.model .nine dd,.principles li,#insight{font-size:14px}.stepper button{font-size:14px}.model .plan{font-size:12px}.model h3{gap:9px}}
+@media(prefers-reduced-motion:reduce){.cycle span{transition:none}}
+
+.frame.enlarged img{height:auto;align-self:flex-start;cursor:default}
+.frame{scrollbar-color:#68aeab #e2f1ec}
+.frame.enlarged+.controls:before{content:"滑动查看";font-size:13px;color:#cde4df}
+@media(min-width:650px){.frame.enlarged+.controls:before{display:none}}
+@media(max-width:365px){.controls{gap:9px}.controls button{padding-inline:12px}}
+.model .stepper button{cursor:pointer}
 </style></head>
 <body><main id="start"><header>
 <div class="top"><span>LEAVE FOR YOU</span><a href="#intro">作品介绍 ↓</a></div>
@@ -48,10 +98,12 @@ dialog{background:transparent;padding:0;border:0;margin:auto;max-width:99vw;max-
 <div class="bar"><button id="play">▶　播放视频 · 01:16</button><a id="direct" href="./film.mp4">直接打开视频 ↗</a></div>
 <p class="note">宣传视频初版，基于现有 App UI 截图制作，<wbr>非真实 App 操作录屏。</p>
 </header>
-<nav class="chapters" id="intro" aria-label="作品介绍目录"><a href="#why"><b>01</b>为什么做</a><a href="#product"><b>02</b>怎么做</a><a href="#model"><b>03</b>怎么成</a></nav>
+<nav class="chapters" id="intro" aria-label="作品介绍目录"><a href="#why"><b>01</b>项目背景</a><a href="#product"><b>02</b>产品设计</a><a href="#model"><b>03</b>商业模式</a></nav>
 <section class="why" id="why">
-<div class="k">01　为什么做</div>
-<h2>为什么连一句“我爱你”，<br><em>都那么难说出口？</em></h2>
+<div class="k">01　项目背景</div>
+<h2>《留给你的》是什么？</h2>
+<p>《留给你的》是一款面向家庭的数字记忆应用。家人可以把照片、语音和文字按人物整理在一起，写信给指定的人，约好送达日期或开启条件。</p>
+<h3 style="font-size:21px;margin:26px 0 10px">为什么想做这款应用？</h3>
 <p>有些话，总觉得下次见面再说也行。可当家人住在不同的城市，见面越来越少，我们还能怎样把想说的话留给彼此？</p>
 <img class="art" src="./art/photostack.webp" alt="散落的照片、留言、语音和视频" width="872" height="479" style="height:auto">
 <div class="finding"><small>用户调研　／　深度访谈</small>
@@ -61,9 +113,9 @@ dialog{background:transparent;padding:0;border:0;margin:auto;max-width:99vw;max-
 <p>照片找到了，语音还散在聊天记录里。我们想把它们放在一起，也把接下来的选择留给你。想交给谁？哪一天送到？收到的人又能怎样接着记录？</p>
 </section>
 <section class="journey" id="product">
-<div class="k">02　怎么做</div>
-<h2>从我留下的这一刻，<br><em>到你打开的那一天。</em></h2>
-<p>先选一张照片，说说它的来历。再选一个人，把想说的话写进信里，约好送达的日子。</p>
+<div class="k">02　产品设计</div>
+<h2>一段记忆怎样交到家人手里？</h2>
+<p>从留下一张照片到家人打开一封信，下面四个场景展示了记录、指定对象、日常陪伴和安全接收的过程。</p>
 <details class="path"><summary>一段记忆会经过哪六步？</summary>
 <p>「放一片」留下一张照片，「说进去」补上当时的声音。在「守护空间」里，和同一个人有关的回忆可以放在一起。</p>
 <p>「小人陪伴」让你平日里也能和数字形象聊聊天。你也能在「传承计划」里安排送达时间和对象。到了「开启日」，对方通过验证，就可以打开你留给 TA 的内容。</p>
@@ -87,7 +139,7 @@ dialog{background:transparent;padding:0;border:0;margin:auto;max-width:99vw;max-
 <section class="trust" id="privacy"><div class="k">安全与隐私</div>
 <div class="safety"><img src="./art/card_letter.webp" width="556" height="403" style="height:auto" alt="">
 <h2>留给谁，何时打开，<br>由你决定。</h2>
-<p>我们在设计里设了三道保护。</p>
+<p>产品设计包含三项安全措施。</p>
 <p><strong>端到端加密。</strong>照片和信件先在本地加密，服务端只保存密文。</p>
 <p><strong>自己保管密钥。</strong>主密钥在本地生成，由本人保管，平台不代管。</p>
 <p><strong>防止误触发。</strong>长时间未登录不会直接解锁。交付前还要核验身份、设备和查看权限，并再次确认。</p></div>
@@ -95,25 +147,68 @@ dialog{background:transparent;padding:0;border:0;margin:auto;max-width:99vw;max-
 <p>AI 可以给照片归类、整理纪念册草稿，也可以提醒你有一封信要送出。哪些回忆值得留下、愿意分享给谁，始终由你判断。</p>
 <p>数字形象不能擅自模仿家人的声音、伪造人格，或以家人的口吻说出对方没说过的话。</p></div>
 </section>
-<section class="model" id="model"><div class="k">03　怎么成</div>
-<h2>收到一封信的人，<br><em>也可以开始记录。</em></h2>
-<p>最初，家里可能只有一个人整理照片。等一封信送到，收信的人也可以留下自己记得的那一面。</p>
-<button class="cycle zoom" aria-label="放大查看商业循环图"><img src="./art/business_p50.webp" alt="从免费记录到整理、守护、传承、接收，接收者也能成为记录者" width="960" height="710" style="height:auto"></button>
-<p>我们的设想是让每个人都能免费开始记录。等到想把散落的照片整理成册，或希望长期保管重要的信件时，再按需要选择付费服务。</p>
-<details><summary>这些服务怎样长期维持？</summary>
-<p><strong>家庭用户</strong>可以按需选择会员订阅、单项整理、长期保管或实体成册。记录的人和付费的人可以是同一个人，也可以由子女为父母付费。</p>
-<p><strong>机构合作</strong>　我们设想与照相馆一起制作相册，或与养老机构一起整理回忆。计划用这些服务的收入承担存储、日常维护和相册制作的费用。</p></details>
+<section class="model" id="model">
+<div class="k">03　商业模式</div>
+<h2>家庭免费记录，<br><em>按需选择付费服务</em></h2>
+<p>《留给你的》计划免费开放日常记录。家人想把多年照片整理成册、长期保管信件，或把回忆印成一本书时，再选择相应的付费服务。</p>
+<p class="plan">以下为拟议的收费方式与合作方向。</p>
+<div class="market">
+<h3><i>01</i>市场定位与目标用户</h3>
+<dl class="audience">
+<dt>25–45 岁的<br>家庭记录者</dt><dd>整理全家的照片和语音，也可能替父母购买保管或成册服务。</dd>
+<dt>45 岁以上的<br>父母</dt><dd>讲述照片背后的经历，写下想交代的事，决定留给哪位家人。</dd>
+<dt>机构与渠道</dt><dd>养老和安宁疗护机构可组织人生故事记录，照相馆可提供老照片翻拍和相册制作。</dd>
+</dl>
+</div>
+<div class="blueprint">
+<h3><i>02</i>商业模式画布</h3>
+<p>以一本家庭纪念册为例，家人提供照片、讲述往事，平台辅助整理，照相馆和印刷商负责翻拍与成册。家庭按订单付费，平台协调制作与交付。</p>
+<button class="canvas-pic zoom" aria-label="放大商业模式画布"><img src="./art/canvas-17.webp" width="2701" height="1061" alt="商业模式画布，九个模块的文字说明见下方"><span>点图放大，左右滑动查看　↗</span></button>
+<details class="nine"><summary>逐项阅读画布的九个模块</summary><dl><dt><b>01</b>客户细分</dt><dd>家庭中负责记录的子女、希望保留人生经历的父母，以及有生命记录需求的养老和安宁疗护机构。</dd>
+<dt><b>02</b>价值主张</dt><dd>把照片、语音和文字按人物与事件放在一起，减少手动整理。由本人指定谁能接收、何时能打开。</dd>
+<dt><b>03</b>渠道通路</dt><dd>家庭可通过记录端和接收端使用服务。计划通过照相馆翻拍与相册自提、机构活动和开启日短信触达更多用户。</dd>
+<dt><b>04</b>客户关系</dt><dd>为记录者和接收者分别设计界面，支持子女协助办理。服务设计包括无广告、轻声提醒、AI 陪伴和内容导出。</dd>
+<dt><b>05</b>收入来源</dt><dd>计划通过会员订阅、长期保管、单项服务、实体成册和机构合作获得收入。</dd>
+<dt><b>06</b>核心资源</dt><dd>经用户授权的素材、按人物和关系整理的记录、交付权限与时间安排，以及家庭用户对平台的信任。</dd>
+<dt><b>07</b>关键业务</dt><dd>开发和维护产品，改进 AI 整理能力，保障数据安全，跟进相册制作、交付与机构服务。</dd>
+<dt><b>08</b>重要合作</dt><dd>拟与技术供应商、照相馆、修片师和印刷商协作，也考虑与养老机构、安宁疗护机构和企业工会合作。</dd>
+<dt><b>09</b>成本结构</dt><dd>主要投入包括产品与 AI 研发、平台运维、存储与带宽、市场推广，以及实体相册的制作和交付。</dd></dl></details>
+</div>
+<div class="growth" id="growth">
+<h3><i>03</i>商业增长循环</h3>
+<p>同一张照片，从存入相册到送给家人，会经过哪些环节？点选图下的五个环节，查看对应的服务。</p>
+<button class="cycle zoom" aria-label="放大商业增长循环图"><img src="./art/cycle-18.webp" width="1933" height="1452" alt="留下、整理、守护、传承、接收，接收者也能成为记录者"><span aria-hidden="true" style="left:48.5%;top:21.7%"></span><span aria-hidden="true" style="left:73.1%;top:44.7%"></span><span aria-hidden="true" style="left:62.5%;top:79%"></span><span aria-hidden="true" style="left:33.6%;top:79%"></span><span aria-hidden="true" style="left:24.8%;top:44.4%"></span></button>
+<div class="stepper" role="group" aria-label="选择商业循环环节"><button aria-pressed="true" aria-controls="insight">留下</button><button aria-pressed="false" aria-controls="insight">整理</button><button aria-pressed="false" aria-controls="insight">守护</button><button aria-pressed="false" aria-controls="insight">传承</button><button aria-pressed="false" aria-controls="insight">接收</button></div>
+<p id="insight"><strong>留下</strong>　家庭成员免费记录照片、语音和文字，先保存想留下的内容。</p>
+<ol class="principles">
+<li><strong>免费记录。</strong>家庭成员可以先试用，省去首次记录前的付费门槛。</li>
+<li><strong>按需付费。</strong>整理和成册可以按次购买，长期保管按期限收费。</li>
+<li><strong>家庭传播。</strong>接收者通过一封信认识产品，有机会成为下一位记录者。</li>
+</ol>
+</div>
+<div class="revenue">
+<h3><i>04</i>盈利模式与成本结构</h3>
+<p>家庭可以按期订阅，也可以只为一次制作付费。机构则按服务项目采购。</p>
+<dl class="fees"><dt><img loading="lazy" src="./art/income0.webp" alt="">会员订阅</dt><dd>经常整理家庭照片的用户，可按期订阅进阶整理服务。</dd>
+<dt><img loading="lazy" src="./art/income1.webp" alt="">长期保管</dt><dd>家庭按需要选择保管期限，支付长期存储与管理费用。</dd>
+<dt><img loading="lazy" src="./art/income2.webp" alt="">单项服务</dt><dd>只想让一张照片动起来，或生成一本 AI 纪念册，可以按次购买。</dd>
+<dt><img loading="lazy" src="./art/income3.webp" alt="">实体成册</dt><dd>用户选定照片和文字后，按订单支付排版、印刷与装订费用。</dd>
+<dt><img loading="lazy" src="./art/income4.webp" alt="">机构合作</dt><dd>养老机构可按项目采购口述记录、影像整理或纪念册制作服务。</dd></dl>
+<div class="cost"><h4>收入用在哪里？</h4>
+<p>会员和保管收入计划用于产品研发、平台维护、数据存储与带宽。相册订单和机构项目需要支付制作、配送与服务人员的费用。</p>
+<p>要判断这种模式能否持续，还要看有多少家庭愿意付费，以及扣除制作和配送费用后，剩余收入能否覆盖研发、运维和市场推广成本。</p></div>
+</div>
 </section>
 <section class="progress" id="progress"><div class="k">项目进展</div>
-<h2>收信的人，<br>还得再装一个 App 吗？</h2>
-<p>不用。点开链接，输入口令，通过验证后，就能在手机浏览器里查看留给自己的内容。</p>
+<h2>从 App 记录到网页接收</h2>
+<p>记录者在 App 里选择守护对象、创建卡片。接收人打开链接，输入口令并通过验证，就能在手机浏览器中查看内容，无需安装 App。</p>
 <div class="pair"><button class="zoom" aria-label="放大查看照片页"><img src="./art/app_photos.webp" alt="按人物整理的照片页" width="775" height="1680" style="height:auto"></button><button class="zoom" aria-label="放大查看时光信箱"><img src="./art/app_letters.webp" alt="时光信箱的待送达与已送达列表" width="775" height="1680" style="height:auto"></button></div>
-<p>目前，项目已跑通从 App 端记录、选择守护对象，到接收方在网页上打开内容的流程。</p>
+
 <details><summary>查看开发与测试进展</summary><p><strong>App 与网页</strong>　Flutter 端已能完成记录、选择守护对象、管理卡片和成员。接收端用网页打开，免安装。</p>
 <p><strong>后台与测试</strong>　FastAPI 后台使用 11 张数据表，管理权限、状态变化和审计记录。项目已编写 113 条自动化测试。</p></details>
 </section>
 <footer><img src="./art/stone_logo.webp" alt="" width="331" height="248" style="height:auto"><h2>留给你的，不只是文件。</h2><p>把重要的爱，留给重要的人。</p><a href="#start">回到视频 ↑</a></footer>
-</main><dialog aria-label="图片大图"><img alt=""><button>关闭大图 ×</button></dialog><script>
+</main><dialog aria-label="图片大图"><div class="frame"><img alt=""></div><div class="controls"><button id="magnify">放大细节</button><button id="dismiss">关闭大图 ×</button></div></dialog><script>
 const v=document.querySelector('video'),play=document.querySelector('#play');
 play.onclick=()=>v.paused?v.play().catch(e=>{if(e.name!=='AbortError')location.href=document.querySelector('#direct').href}):v.pause();
 const preview=document.createElement('button');
@@ -135,13 +230,59 @@ document.querySelectorAll('.stage img').forEach(im=>{
  const btn=document.createElement('button');btn.className='zoom';btn.setAttribute('aria-label','放大查看'+im.alt);
  im.replaceWith(btn);btn.append(im);
 });
+const frame=box.querySelector('.frame'),magnify=box.querySelector('#magnify');
+function resizeImage(enlarge){
+ frame.classList.toggle('enlarged',enlarge);
+ magnify.textContent=enlarge?'查看全图':'放大细节';
+ if(enlarge){
+  frame.style.setProperty('--expanded',Math.max(frame.clientWidth*1.6,Math.min(big.naturalWidth,frame.clientWidth*3.4))+'px');
+ }
+ frame.scrollTop=0;frame.scrollLeft=enlarge?(frame.scrollWidth-frame.clientWidth)/2:0;
+}
 document.querySelectorAll('.zoom').forEach(btn=>btn.onclick=()=>{
  const im=btn.querySelector('img');
  if(typeof box.showModal!=='function'){window.open(im.src,'_blank');return}
  big.src=im.src;big.alt=im.alt;box.showModal();document.documentElement.classList.add('open-zoom');
+ resizeImage(btn.classList.contains('canvas-pic')&&window.innerWidth<900);
 });
-box.onclick=()=>box.close();
+magnify.onclick=()=>resizeImage(!frame.classList.contains('enlarged'));
+box.querySelector('#dismiss').onclick=()=>box.close();
+box.onclick=e=>{if(e.target===box)box.close()};
 box.onclose=()=>document.documentElement.classList.remove('open-zoom');
+
+// 滚动时依次突出原图中的五个环节，手动选择时优先保留用户选中的内容。
+const loop=document.querySelector('.cycle'),spots=loop.querySelectorAll('span'),steps=[...document.querySelectorAll('.stepper button')],insight=document.querySelector('#insight');
+const notes=[
+ '家庭成员免费记录照片、语音和文字，先保存想留下的内容。',
+ '照片积累多了，家人可以按次制作 AI 纪念册，或订阅进阶整理服务。',
+ '希望把信件保存到未来某一天的家庭，可以选择长期保管服务。',
+ '家人按约定交付数字内容，也可以付费把选好的回忆印成实体纪念册。',
+ '收信人通过验证后查看内容，也可以开始记录自己的经历，让另一位家人收到。'
+];
+let selected=-1,manual=false;
+function highlight(n){
+ if(n===selected)return;
+ selected=n;
+ steps.forEach((s,j)=>{s.setAttribute('aria-pressed',j===n);spots[j].classList.toggle('on',j===n)});
+ const name=document.createElement('strong');name.textContent=steps[n].textContent;
+ insight.replaceChildren(name,document.createTextNode('　'+notes[n]));
+}
+steps.forEach((s,n)=>s.onclick=()=>{manual=true;highlight(n)});
+highlight(0);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ let waiting=false;
+ function follow(){
+  waiting=false;
+  const r=loop.getBoundingClientRect(),h=innerHeight;
+  if(r.bottom<0||r.top>h){manual=false;return}
+  if(manual)return;
+  const portion=(h*.87-r.top-r.height*.5)/(h*.59);
+  highlight(Math.min(4,Math.max(0,Math.floor(portion*5))));
+ }
+ function schedule(){if(!waiting){waiting=true;requestAnimationFrame(follow)}}
+ addEventListener('scroll',schedule,{passive:true});
+ addEventListener('resize',schedule);schedule();
+}
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
  const anim=new IntersectionObserver(items=>items.forEach(item=>{
  if(item.isIntersecting){item.target.classList.add('appear');anim.unobserve(item.target)}
